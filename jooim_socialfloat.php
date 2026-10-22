@@ -96,7 +96,7 @@ class Jooim_Socialfloat extends Module
             $this->l('Social URLs are taken from the standard ps_socialfollow module. Configure the links there; this module only changes their frontend display.') .
             '</div>';
 
-        return JooimPortfolioAdmin::render($this, $this->portfolioPanels().$output, $this->context, $this->_path);
+        return JooimPortfolioAdmin::render($this, $this->portfolioPanels().'<!--jooim-settings-->'.$output, $this->context, $this->_path);
     }
 
     protected function renderForm()
@@ -148,7 +148,7 @@ class Jooim_Socialfloat extends Module
             ],
         ];
 
-        return $helper->generateForm([$fieldsForm]);
+        return $helper->generateForm([JooimPortfolioAdmin::fields($fieldsForm, $helper->tpl_vars['fields_value'])]);
     }
 
     public function hookActionFrontControllerSetMedia()
@@ -253,7 +253,7 @@ class Jooim_Socialfloat extends Module
         $status=empty($update['version']) ? $this->l('No published release could be verified.') :
             (version_compare($update['version'],$this->version,'>') ? $this->l('A new module version is available.') : $this->l('The module is up to date.'));
         $action=$this->context->link->getAdminLink('AdminModules',true,[],['configure'=>$this->name]);
-        return '<div class="panel"><h3>'.$e($this->l('Joobox support for this module')).'</h3><p>'.$e($this->l('This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.')).'</p><a class="btn btn-primary" href="https://support.joobox.eu" target="_blank" rel="noopener noreferrer">'.$e($this->l('Get Joobox support')).'</a> <a class="btn btn-default" href="https://github.com/JOO-INTERNET-MEDIA-LTD/jooim_socialfloat" target="_blank" rel="noopener noreferrer">GitHub</a></div>'
-            .'<div class="panel"><h3>'.$e($this->l('Update check')).'</h3><p>'.$e($this->l('Current module version')).': '.$e($this->version).'</p><p>'.$e($this->l('Latest version on GitHub')).': '.$e($update['version'] ?? '—').'</p><p>'.$e($this->l('Last checked')).': '.$e($update['checked'] ?? '—').' UTC</p><p>'.$e($status).'</p><p>'.$e($this->l('For PrestaShop installation, do not use GitHub automatic Source code ZIP. Use only the installation ZIP file from the release assets.')).'</p><form method="post" action="'.$e($action).'"><input type="hidden" name="token" value="'.$e(Tools::getAdminTokenLite('AdminModules')).'"><button class="btn btn-default" name="checkSocialfloatUpdate" value="1">'.$e($this->l('Check now')).'</button></form></div>';
+        return '<div class="panel jooim-support"><h3>'.$e($this->l('Joobox support for this module')).'</h3><p>'.$e($this->l('This free GitHub module is provided without individual technical support. Installation, configuration, production testing, updates and troubleshooting are available to customers of Joobox PrestaShop Cloud or another paid service expressly agreed with JOO INTERNET MEDIA LTD.')).'</p><a class="btn btn-primary" href="https://support.joobox.eu" target="_blank" rel="noopener noreferrer">'.$e($this->l('Get Joobox support')).'</a> <a class="btn btn-default" href="https://github.com/JOO-INTERNET-MEDIA-LTD/jooim_socialfloat" target="_blank" rel="noopener noreferrer">GitHub</a></div>'
+            .'<div class="panel jooim-updates"><h3>'.$e($this->l('Update check')).'</h3><p>'.$e($this->l('Current module version')).': '.$e($this->version).'</p><p>'.$e($this->l('Latest version on GitHub')).': '.$e($update['version'] ?? '—').'</p><p>'.$e($this->l('Last checked')).': '.$e($update['checked'] ?? '—').' UTC</p><p>'.$e($status).'</p><p>'.$e($this->l('For PrestaShop installation, do not use GitHub automatic Source code ZIP. Use only the installation ZIP file from the release assets.')).'</p><form method="post" action="'.$e($action).'"><input type="hidden" name="token" value="'.$e(Tools::getAdminTokenLite('AdminModules')).'"><button class="btn btn-default" name="checkSocialfloatUpdate" value="1">'.$e($this->l('Check now')).'</button></form></div>';
     }
 }
