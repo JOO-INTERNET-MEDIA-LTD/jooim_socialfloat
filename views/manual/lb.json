@@ -1,0 +1,84 @@
+{
+  "language": "lb",
+  "title": "Handbuch",
+  "settings": "Astellungen",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Astellungen",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Astellungen",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Vertikal Positioun vun uewen (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Gitt 5–90 Prozent fir d'Positioun vum schwiewende Panel an. Start ëm 30–45 a kontrolléiert d'Resultat mam Butteksheader an dem Cookiedialog. Dat ass Prozent, net Pixel.",
+            "text_language": "lb",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Um Handy verstoppen",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Un verstoppt de Panel a Siichtberäicher bis zu 767 Pixel breet. Aus erlaabt en och um Handy; kontrolléiert, datt en keng Keeskontrollen verdeckt. Sozialprofil-URLen ginn am separate ps_socialfollow-Modul konfiguréiert, net hei.",
+            "text_language": "lb",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Operatiounen",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Späicheren",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Späicheren applizéiert den aktuelle Formular op de gewielte Buttek; nëmmen e Schalter oder eng Lëscht z'änneren späichert net. Am GA4 ginn Miessung, Bestellungen an Erweidert zesumme gespäichert; déi separat Formulare vum Banner ginn onofhängeg gespäichert.",
+            "text_language": "lb",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Kontroll vun Aktualiséierungen",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Kontrolléiert d'Metadate vun der neister stabiler GitHub-Verëffentlechung. Et gëtt kee Code erofgelueden oder installéiert. Installéiert Versioun, neist Versioun an UTC-Kontrollzäit si verschidde Wäerter; net verfügbar heescht net aktuell. Installéiert nëmmen den Installatiouns-ZIP vun der Verëffentlechung mat sengem SHA256.",
+            "text_language": "lb",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Sicht déi selwecht Tab an Astellungsbezeechnung wéi am Konfiguratiounsformular. All Entrée erkläert d'Wierkung, wat anzeginn ass an déi verfügbar Optiounen. Ännert d'Astellunge fir ee Buttek a benotzt duerno de Späicheren-Knäppche vun där Sektioun.",
+      "default": "Standardwäert",
+      "expected": "Wat aginn / auswielen",
+      "choices": "Disponibel Optiounen",
+      "on": "Ugeschalt",
+      "off": "Ausgeschalt",
+      "empty": "Eidel",
+      "action": "Aktioun; kee gespäicherte Wäert",
+      "dynamic": "Ofhängeg vum Buttek / vun der gewielter Sprooch"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

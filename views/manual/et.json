@@ -1,0 +1,84 @@
+{
+  "language": "et",
+  "title": "Juhend",
+  "settings": "Seaded",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Seaded",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Seaded",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Vertikaalne asukoht ülalt (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Sisestage hõljuva paneeli asukohaks 5–90 protsenti. Alustage umbes 30–45-st ning kontrollige tulemust koos poe päise ja küpsisedialoogiga. See on protsent, mitte pikslid.",
+            "text_language": "et",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Peida mobiilis",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Sees peidab paneeli kuni 767 pikslit laiades vaatealades. Väljas lubab seda ka mobiilis; kontrollige, et kassajuhtelemendid pole kaetud. Suhtlusprofiilide URL-id seadistatakse eraldi moodulis ps_socialfollow, mitte siin.",
+            "text_language": "et",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Toimingud",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Salvesta",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Salvesta rakendab praeguse vormi valitud poele; pelgalt lüliti või valiku muutmine ei salvesta. GA4 puhul salvestatakse Mõõtmine, Tellimused ja Täpsemalt koos; bänneri eraldi vormid salvestatakse sõltumatult.",
+            "text_language": "et",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Uuenduste kontroll",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Kontrollige uusima stabiilse GitHubi väljalaske metaandmeid. Koodi ei laadita alla ega paigaldata. Paigaldatud versioon, uusim versioon ja UTC kontrolliaeg on erinevad väärtused; pole saadaval ei tähenda ajakohast. Paigaldage ainult väljalaske paigaldus-ZIP koos selle SHA256-ga.",
+            "text_language": "et",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Leidke sama vahekaart ja seadistuse nimi nagu seadistusvormil. Iga kirje selgitab mõju, sisestatavat väärtust ja valikuid. Muutke ühe poe seadistusi ning kasutage seejärel vastava jaotise nuppu Salvesta.",
+      "default": "Vaikeväärtus",
+      "expected": "Mida sisestada / valida",
+      "choices": "Saadaolevad valikud",
+      "on": "Sees",
+      "off": "Väljas",
+      "empty": "Tühi",
+      "action": "Toiming; väärtust ei salvestata",
+      "dynamic": "Sõltub poest / valitud keelest"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

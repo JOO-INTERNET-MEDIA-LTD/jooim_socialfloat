@@ -1,0 +1,84 @@
+{
+  "language": "fr",
+  "title": "Manuel",
+  "settings": "Paramètres",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Paramètres",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Paramètres",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Position verticale depuis le haut (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Saisissez 5–90 pour cent pour la position du panneau flottant. Commencez autour de 30–45 et vérifiez avec l’en-tête de boutique et la boîte de dialogue des cookies. Il s’agit d’un pourcentage, pas de pixels.",
+            "text_language": "fr",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Masquer sur mobile",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Activé masque le panneau sur les fenêtres jusqu’à 767 pixels de large. Désactivé l’autorise aussi sur mobile ; vérifiez qu’il ne recouvre pas les commandes de paiement. Les URL des profils sociaux se configurent dans le module séparé ps_socialfollow, pas ici.",
+            "text_language": "fr",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Opérations",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Enregistrer",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Enregistrer applique le formulaire actuel à la boutique sélectionnée ; modifier un interrupteur ou une sélection ne suffit pas. Dans GA4, l’enregistrement couvre ensemble Mesure, Commandes et Avancé ; les formulaires distincts de la bannière sont enregistrés indépendamment.",
+            "text_language": "fr",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Vérification des mises à jour",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Vérifiez les métadonnées de la dernière version stable sur GitHub. Aucun code n’est téléchargé ni installé. La version installée, la dernière version et l’heure de vérification UTC sont des valeurs différentes ; indisponible ne signifie pas à jour. Installez uniquement le ZIP d’installation de la version, accompagné de son SHA256.",
+            "text_language": "fr",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Retrouvez le même onglet et le même nom de réglage que dans le formulaire de configuration. Chaque entrée explique son effet, la valeur à saisir et les choix disponibles. Modifiez les réglages d’une boutique, puis utilisez le bouton Enregistrer de la section concernée.",
+      "default": "Valeur par défaut",
+      "expected": "Que saisir / choisir",
+      "choices": "Choix disponibles",
+      "on": "Activé",
+      "off": "Désactivé",
+      "empty": "Vide",
+      "action": "Action ; aucune valeur enregistrée",
+      "dynamic": "Selon la boutique / la langue sélectionnée"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

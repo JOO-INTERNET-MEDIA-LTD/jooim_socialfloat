@@ -1,0 +1,84 @@
+{
+  "language": "is",
+  "title": "Handbók",
+  "settings": "Stillingar",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Stillingar",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Stillingar",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Lóðrétt staðsetning frá toppi (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Sláðu inn 5–90 prósent fyrir staðsetningu fljótandi spjaldsins. Byrjaðu um 30–45 og athugaðu útkomu með verslunarhaus og vafrakökuglugga. Þetta er prósenta, ekki pixlar.",
+            "text_language": "is",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Fela í farsíma",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Kveikt felur spjaldið í gluggum allt að 767 pixla breiðum. Slökkt leyfir það líka í farsíma; athugaðu að það hylji ekki greiðslustýringar. URL samfélagsprófíla eru stillt í aðskildu ps_socialfollow-einingunni, ekki hér.",
+            "text_language": "is",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Aðgerðir",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Vista",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Vista beitir núverandi eyðublaði á valda verslun; breyting á rofa eða vali ein og sér vistar ekki. Í GA4 nær vistun saman yfir Mælingar, Pantanir og Ítarlegt; aðskilin eyðublöð borðans eru vistuð sjálfstætt.",
+            "text_language": "is",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Athuga uppfærslur",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Athugaðu lýsigögn nýjustu stöðugu GitHub-útgáfunnar. Þetta sækir ekki eða setur upp kóða. Uppsett útgáfa, nýjasta útgáfa og UTC-tími athugunar eru ólík gildi; ótiltækt merkir ekki uppfært. Settu aðeins upp uppsetningar-ZIP útgáfunnar með tilheyrandi SHA256.",
+            "text_language": "is",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Finndu sama flipa og heiti stillingar og í uppsetningareyðublaðinu. Hver færsla útskýrir áhrif, hvað skal slá inn og tiltæka valkosti. Breyttu stillingum einnar verslunar og notaðu síðan Vista-hnapp þess hluta.",
+      "default": "Sjálfgefið",
+      "expected": "Hvað á að slá inn / velja",
+      "choices": "Valkostir",
+      "on": "Kveikt",
+      "off": "Slökkt",
+      "empty": "Tómt",
+      "action": "Aðgerð; ekkert vistað gildi",
+      "dynamic": "Fer eftir verslun / völdu tungumáli"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

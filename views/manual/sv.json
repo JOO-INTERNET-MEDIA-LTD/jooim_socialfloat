@@ -1,0 +1,84 @@
+{
+  "language": "sv",
+  "title": "Handbok",
+  "settings": "Inställningar",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Inställningar",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Inställningar",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Vertikal position uppifrån (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Ange 5–90 procent för flytande panelens placering. Börja kring 30–45 och kontrollera resultatet med butikens sidhuvud och cookiedialog. Detta är procent, inte pixlar.",
+            "text_language": "sv",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Dölj på mobil",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "På döljer panelen vid visningsbredder upp till 767 pixlar. Av tillåter den även på mobil; kontrollera att kassakontroller inte täcks. Adresser till sociala profiler konfigureras i separata modulen ps_socialfollow, inte här.",
+            "text_language": "sv",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Åtgärder",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Spara",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Spara tillämpar det aktuella formuläret på vald butik; enbart ändring av en omkopplare eller ett val sparar ingenting. I GA4 sparas Mätning, Beställningar och Avancerat tillsammans; bannerns separata formulär sparas oberoende.",
+            "text_language": "sv",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Uppdateringskontroll",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Kontrollera metadata för den senaste stabila GitHub-versionen. Ingen kod hämtas eller installeras. Installerad version, senaste version och kontrolltid i UTC är olika värden; otillgänglig betyder inte aktuell. Installera endast versionens installations-ZIP med dess SHA256.",
+            "text_language": "sv",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Hitta samma flik och inställningsnamn som i konfigurationsformuläret. Varje post förklarar effekten, vad som ska anges och tillgängliga val. Ändra inställningarna för en butik och använd sedan avsnittets Spara-knapp.",
+      "default": "Standardvärde",
+      "expected": "Vad du ska ange / välja",
+      "choices": "Tillgängliga alternativ",
+      "on": "På",
+      "off": "Av",
+      "empty": "Tomt",
+      "action": "Åtgärd; inget sparat värde",
+      "dynamic": "Beror på butiken / det valda språket"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

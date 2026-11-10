@@ -1,0 +1,84 @@
+{
+  "language": "cs",
+  "title": "Manuál",
+  "settings": "Nastavení",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Nastavení",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Nastavení",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Svislá poloha od horního okraje (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Zadejte 5–90 procent pro polohu plovoucího panelu. Začněte kolem 30–45 a zkontrolujte výsledek se záhlavím obchodu a cookie dialogem. Jde o procenta, nikoli pixely.",
+            "text_language": "cs",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Skrýt na mobilu",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Zapnuto skryje panel v oknech širokých nejvýše 767 pixelů. Vypnuto jej povolí i na mobilu; zkontrolujte, že nezakrývá ovládání dokončení nákupu. URL sociálních profilů se nastavují v samostatném modulu ps_socialfollow, nikoli zde.",
+            "text_language": "cs",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Operace",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Uložit",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Uložit použije aktuální formulář pro vybraný obchod; samotné přepnutí přepínače nebo změna výběru nic neuloží. V GA4 se společně ukládají Měření, Objednávky a Pokročilé; oddělené formuláře banneru se ukládají samostatně.",
+            "text_language": "cs",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Kontrola aktualizací",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Zkontrolujte metadata nejnovějšího stabilního vydání na GitHubu. Kód se nestahuje ani neinstaluje. Nainstalovaná verze, nejnovější verze a čas kontroly UTC jsou různé hodnoty; nedostupné není totéž co aktuální. Instalujte pouze instalační ZIP vydání s jeho SHA256.",
+            "text_language": "cs",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Najděte stejnou záložku a název nastavení jako v konfiguračním formuláři. Každá položka vysvětluje její účinek, co zadat a dostupné možnosti. Změňte nastavení jednoho obchodu a pak použijte tlačítko Uložit v příslušné části.",
+      "default": "Výchozí hodnota",
+      "expected": "Co zadat / zvolit",
+      "choices": "Dostupné možnosti",
+      "on": "Zapnuto",
+      "off": "Vypnuto",
+      "empty": "Prázdné",
+      "action": "Akce; neukládá vlastní hodnotu",
+      "dynamic": "Podle obchodu / vybraného jazyka"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

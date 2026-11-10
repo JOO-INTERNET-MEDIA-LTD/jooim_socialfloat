@@ -32,7 +32,7 @@ class Jooim_Socialfloat extends Module
     {
         $this->name = 'jooim_socialfloat';
         $this->tab = 'front_office_features';
-        $this->version = '1.0.0';
+        $this->version = '1.00.00';
         $this->author = 'JOO INTERNET MEDIA LTD';
         $this->need_instance = 0;
         $this->bootstrap = true;

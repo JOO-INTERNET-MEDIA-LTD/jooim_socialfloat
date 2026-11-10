@@ -5,7 +5,7 @@ Shows configured ps_socialfollow URLs as a fixed slide-out social sidebar. The e
 | | |
 | --- | --- |
 | Module | `jooim_socialfloat` |
-| Source version | `1.0.0` |
+| Source version | `1.00.00` |
 | Target platforms | PrestaShop 8.x and 9.x; staging validation required |
 | Author | JOO INTERNET MEDIA LTD |
 

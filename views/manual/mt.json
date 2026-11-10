@@ -1,0 +1,84 @@
+{
+  "language": "mt",
+  "title": "Manwal",
+  "settings": "Konfigurazzjoni",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Konfigurazzjoni",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Settings",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Pożizzjoni vertikali minn fuq (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Daħħal 5–90 fil-mija għall-pożizzjoni tal-pannell li jżomm f'wiċċ l-ilma. Ibda madwar 30–45 u ċċekkja r-riżultat mal-intestatura tal-ħanut u d-djalogu tal-cookies. Dan huwa persentaġġ, mhux pixels.",
+            "text_language": "mt",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Aħbi fuq il-mowbajl",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Mixgħul jaħbi l-pannell f'żoni viżibbli sa 767 pixel wiesgħa. Mitfi jippermettih fuq il-mowbajl ukoll; iċċekkja li ma jgħattix il-kontrolli tal-checkout. Il-URLs tal-profili soċjali jiġu kkonfigurati fil-modulu separat ps_socialfollow, mhux hawn.",
+            "text_language": "mt",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Operazzjonijiet",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Issejvja",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Issejvja tapplika l-formola attwali għall-ħanut magħżul; bidla fi swiċċ jew lista waħedha ma tissejvjax. Fil-GA4 l-issejvjar ikopri l-Kejl, l-Ordnijiet u l-Avvanzat flimkien; il-formoli separati tal-banner jiġu ssejvjati indipendentement.",
+            "text_language": "mt",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Verifika għall-aġġornamenti",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Iċċekkja l-metadata tal-aħħar rilaxx stabbli ta’ GitHub. Ma jniżżilx jew jinstalla kodiċi. Il-verżjoni installata, l-aħħar verżjoni u l-ħin tal-kontroll UTC huma valuri differenti; mhux disponibbli ma jfissirx aġġornat. Installa biss iż-ZIP tal-installazzjoni tar-rilaxx bis-SHA256 tiegħu.",
+            "text_language": "mt",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Sib l-istess tab u isem tas-setting bħal fil-formola tal-konfigurazzjoni. Kull entrata tispjega l-effett, x’għandek iddaħħal u l-għażliet disponibbli. Ibdel is-settings għal ħanut wieħed, imbagħad uża l-buttuna Issejvja ta’ dik it-taqsima.",
+      "default": "Valur predefinit",
+      "expected": "X'għandek iddaħħal / tagħżel",
+      "choices": "Għażliet disponibbli",
+      "on": "Mixgħul",
+      "off": "Mitfi",
+      "empty": "Vojt",
+      "action": "Azzjoni; ebda valur maħżun",
+      "dynamic": "Skont il-ħanut / il-lingwa magħżula"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}
