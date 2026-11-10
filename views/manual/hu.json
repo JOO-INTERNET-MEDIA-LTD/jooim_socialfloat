@@ -1,0 +1,84 @@
+{
+  "language": "hu",
+  "title": "Kézikönyv",
+  "settings": "Beállítások",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Beállítások",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Beállítások",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Függőleges helyzet felülről (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Adjon meg 5–90 százalékot a lebegő panel helyzetéhez. Kezdjen körülbelül 30–45-tel, és ellenőrizze az üzlet fejlécével és a sütiablakkal. Ez százalék, nem pixel.",
+            "text_language": "hu",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Elrejtés mobilon",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "A Be elrejti a panelt legfeljebb 767 pixel széles nézetekben. A Ki mobilon is engedi; ellenőrizze, nem takarja-e a pénztár vezérlőit. A közösségi profilok URL-jei a külön ps_socialfollow modulban állíthatók, nem itt.",
+            "text_language": "hu",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Műveletek",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Mentés",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "A Mentés az aktuális űrlapot alkalmazza a kiválasztott üzletre; egy kapcsoló vagy lista módosítása önmagában nem ment. A GA4-ben a Mérés, Rendelések és Speciális együtt mentődik; a szalag külön űrlapjai egymástól függetlenül mentődnek.",
+            "text_language": "hu",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Frissítések ellenőrzése",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Ellenőrizze a legújabb stabil GitHub-kiadás metaadatait. Nem tölt le és nem telepít kódot. A telepített verzió, a legújabb verzió és az ellenőrzés UTC-időpontja külön értékek; az elérhetetlenség nem jelent naprakészséget. Csak a kiadás telepítési ZIP-jét telepítse a hozzá tartozó SHA256-tal.",
+            "text_language": "hu",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Keresse meg a konfigurációs űrlappal azonos lapot és beállításnevet. Minden bejegyzés ismerteti a hatást, a megadandó értéket és a lehetőségeket. Egy üzlet beállításait módosítsa, majd használja az adott rész Mentés gombját.",
+      "default": "Alapértelmezett érték",
+      "expected": "Mit kell megadni / kiválasztani",
+      "choices": "Elérhető lehetőségek",
+      "on": "Bekapcsolva",
+      "off": "Kikapcsolva",
+      "empty": "Üres",
+      "action": "Művelet; nincs mentett érték",
+      "dynamic": "Az áruháztól / a kiválasztott nyelvtől függ"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

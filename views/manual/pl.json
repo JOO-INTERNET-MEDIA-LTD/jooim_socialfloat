@@ -1,0 +1,84 @@
+{
+  "language": "pl",
+  "title": "Instrukcja",
+  "settings": "Ustawienia",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Ustawienia",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Ustawienia",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Pozycja pionowa od góry (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Wpisz 5–90 procent dla pozycji pływającego panelu. Zacznij od około 30–45 i sprawdź wynik z nagłówkiem sklepu i oknem cookie. To procent, a nie piksele.",
+            "text_language": "pl",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Ukryj na telefonie",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Włączenie ukrywa panel przy szerokości widoku do 767 pikseli. Wyłączenie dopuszcza go również na telefonie; sprawdź, czy nie zasłania elementów zakupu. Adresy profili społecznościowych konfiguruje się w osobnym module ps_socialfollow, a nie tutaj.",
+            "text_language": "pl",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Operacje",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Zapisz",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Zapisz stosuje bieżący formularz do wybranego sklepu; sama zmiana przełącznika lub listy nie zapisuje danych. W GA4 zapis obejmuje razem Pomiar, Zamówienia i Zaawansowane; oddzielne formularze banera zapisuje się niezależnie.",
+            "text_language": "pl",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Sprawdzanie aktualizacji",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Sprawdź metadane najnowszego stabilnego wydania GitHub. Nie pobiera ani nie instaluje kodu. Wersja zainstalowana, najnowsza wersja i czas sprawdzenia UTC to różne wartości; niedostępność nie oznacza aktualności. Instaluj wyłącznie instalacyjny plik ZIP wydania z jego SHA256.",
+            "text_language": "pl",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Znajdź tę samą kartę i nazwę ustawienia co w formularzu konfiguracji. Każdy wpis wyjaśnia działanie, wymaganą wartość i dostępne opcje. Zmień ustawienia jednego sklepu, a następnie użyj przycisku Zapisz w danej sekcji.",
+      "default": "Wartość domyślna",
+      "expected": "Co wpisać / wybrać",
+      "choices": "Dostępne opcje",
+      "on": "Włączone",
+      "off": "Wyłączone",
+      "empty": "Puste",
+      "action": "Działanie; bez zapisywanej wartości",
+      "dynamic": "Zależnie od sklepu / wybranego języka"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

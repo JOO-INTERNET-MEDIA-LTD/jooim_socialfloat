@@ -1,0 +1,84 @@
+{
+  "language": "fi",
+  "title": "Käyttöohje",
+  "settings": "Asetukset",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Asetukset",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Asetukset",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Pystysijainti ylhäältä (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Syötä kelluvan paneelin sijainniksi 5–90 prosenttia. Aloita noin 30–45:stä ja tarkista tulos kaupan otsakkeen ja evästeikkunan kanssa. Tämä on prosentti, ei pikseleitä.",
+            "text_language": "fi",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Piilota mobiilissa",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Päällä piilottaa paneelin enintään 767 pikseliä leveissä näyttöalueissa. Pois sallii sen myös mobiilissa; tarkista, ettei se peitä kassatoimintoja. Sosiaalisten profiilien URL:t määritetään erillisessä ps_socialfollow-moduulissa, ei täällä.",
+            "text_language": "fi",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Toiminnot",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Tallenna",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Tallenna ottaa nykyisen lomakkeen käyttöön valitussa kaupassa; pelkkä kytkimen tai valinnan muuttaminen ei tallenna. GA4:ssä tallennus kattaa Mittauksen, Tilaukset ja Lisäasetukset yhdessä; bannerin erilliset lomakkeet tallennetaan erikseen.",
+            "text_language": "fi",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Päivitysten tarkistus",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Tarkista uusimman vakaan GitHub-julkaisun metatiedot. Tämä ei lataa eikä asenna koodia. Asennettu versio, uusin versio ja UTC-tarkistusaika ovat eri arvoja; tietojen puuttuminen ei tarkoita ajantasaisuutta. Asenna vain julkaisun asennus-ZIP ja sen SHA256.",
+            "text_language": "fi",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Etsi sama välilehti ja asetuksen nimi kuin määrityslomakkeessa. Kukin kohta selittää vaikutuksen, syötettävän arvon ja vaihtoehdot. Muuta yhden kaupan asetuksia ja paina sitten kyseisen osion Tallenna-painiketta.",
+      "default": "Oletusarvo",
+      "expected": "Mitä syöttää / valita",
+      "choices": "Käytettävissä olevat vaihtoehdot",
+      "on": "Käytössä",
+      "off": "Pois käytöstä",
+      "empty": "Tyhjä",
+      "action": "Toiminto; arvoa ei tallenneta",
+      "dynamic": "Riippuu kaupasta / valitusta kielestä"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

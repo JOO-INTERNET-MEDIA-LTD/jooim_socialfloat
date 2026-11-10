@@ -1,0 +1,84 @@
+{
+  "language": "nb",
+  "title": "Brukerveiledning",
+  "settings": "Innstillinger",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Innstillinger",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Innstillinger",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Vertikal plassering fra toppen (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Angi 5–90 prosent for det flytende panelets plassering. Start rundt 30–45 og kontroller resultatet mot butikkhodet og cookiedialogen. Dette er prosent, ikke piksler.",
+            "text_language": "nb",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Skjul på mobil",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "På skjuler panelet i visningsområder opptil 767 piksler brede. Av tillater det også på mobil; kontroller at kassekontroller ikke dekkes. Sosiale profil-URL-er konfigureres i den separate ps_socialfollow-modulen, ikke her.",
+            "text_language": "nb",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Operasjoner",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Lagre",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Lagre bruker gjeldende skjema på valgt butikk; endring av en bryter eller liste lagrer ikke alene. I GA4 lagres Måling, Bestillinger og Avansert samlet; bannerets separate skjemaer lagres uavhengig.",
+            "text_language": "nb",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Oppdateringskontroll",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Kontroller metadata for siste stabile GitHub-utgivelse. Dette laster ikke ned eller installerer kode. Installert versjon, nyeste versjon og kontrolltid i UTC er ulike verdier; utilgjengelig betyr ikke oppdatert. Installer bare utgivelsens installasjons-ZIP med tilhørende SHA256.",
+            "text_language": "nb",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Finn samme fane og innstillingsnavn som i konfigurasjonsskjemaet. Hver oppføring forklarer virkningen, hva du skal angi og tilgjengelige valg. Endre innstillingene for én butikk, og bruk deretter Lagre i den aktuelle delen.",
+      "default": "Standardverdi",
+      "expected": "Hva du skal skrive inn / velge",
+      "choices": "Tilgjengelige valg",
+      "on": "På",
+      "off": "Av",
+      "empty": "Tom",
+      "action": "Handling; ingen lagret verdi",
+      "dynamic": "Avhenger av butikken / det valgte språket"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

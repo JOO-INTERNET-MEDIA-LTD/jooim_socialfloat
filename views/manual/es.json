@@ -1,0 +1,84 @@
+{
+  "language": "es",
+  "title": "Manual",
+  "settings": "Ajustes",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Ajustes",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Configuración",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Posición vertical desde arriba (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Introduzca 5–90 por ciento para la posición del panel flotante. Empiece alrededor de 30–45 y compruebe el resultado con la cabecera de la tienda y el diálogo de cookies. Es un porcentaje, no píxeles.",
+            "text_language": "es",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Ocultar en móvil",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Activado oculta el panel en ventanas de hasta 767 píxeles de ancho. Desactivado lo permite también en móvil; compruebe que no cubre los controles de compra. Las URL de perfiles sociales se configuran en el módulo separado ps_socialfollow, no aquí.",
+            "text_language": "es",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Operaciones",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Guardar",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Guardar aplica el formulario actual a la tienda seleccionada; cambiar solamente un interruptor o selector no guarda los cambios. En GA4, el guardado abarca Medición, Pedidos y Avanzado conjuntamente; los formularios separados del banner se guardan de forma independiente.",
+            "text_language": "es",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Comprobación de actualizaciones",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Compruebe los metadatos de la última versión estable de GitHub. No descarga ni instala código. La versión instalada, la última versión y la hora de comprobación UTC son valores diferentes; no disponible no significa actualizado. Instale únicamente el ZIP de instalación de la versión con su SHA256.",
+            "text_language": "es",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Busque la misma pestaña y el mismo nombre de ajuste que en el formulario de configuración. Cada entrada explica su efecto, qué introducir y las opciones disponibles. Cambie los ajustes de una tienda y después use el botón Guardar de esa sección.",
+      "default": "Valor predeterminado",
+      "expected": "Qué introducir / elegir",
+      "choices": "Opciones disponibles",
+      "on": "Activado",
+      "off": "Desactivado",
+      "empty": "Vacío",
+      "action": "Acción; sin valor guardado",
+      "dynamic": "Depende de la tienda / del idioma seleccionado"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}

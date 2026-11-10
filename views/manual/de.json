@@ -1,0 +1,84 @@
+{
+  "language": "de",
+  "title": "Handbuch",
+  "settings": "Einstellungen",
+  "scope": "",
+  "examples": "",
+  "sections": [
+    {
+      "id": "configuration",
+      "title": "Einstellungen",
+      "text": ""
+    }
+  ],
+  "configuration": {
+    "schema": 2,
+    "groups": [
+      {
+        "id": "settings",
+        "title": "Einstellungen",
+        "fields": [
+          {
+            "name": "NAJSOCIALFLOAT_TOP",
+            "label": "Vertikale Position von oben (%)",
+            "type": "number",
+            "default": 35,
+            "meaning": "field:NAJSOCIALFLOAT_TOP",
+            "text": "Geben Sie 5–90 Prozent für die Position des schwebenden Panels ein. Beginnen Sie bei etwa 30–45 und prüfen Sie das Ergebnis zusammen mit Shopkopf und Cookie-Dialog. Dies ist ein Prozentsatz, keine Pixelangabe.",
+            "text_language": "de",
+            "options": []
+          },
+          {
+            "name": "NAJSOCIALFLOAT_HIDE_MOBILE",
+            "label": "Auf Mobilgeräten ausblenden",
+            "type": "switch",
+            "default": true,
+            "meaning": "field:NAJSOCIALFLOAT_HIDE_MOBILE",
+            "text": "Ein blendet das Panel bei sichtbaren Breiten bis 767 Pixel aus. Aus erlaubt es auch auf Mobilgeräten; prüfen Sie, dass keine Bedienelemente des Bestellvorgangs verdeckt werden. Social-Profil-URLs werden im separaten Modul ps_socialfollow konfiguriert, nicht hier.",
+            "text_language": "de",
+            "options": []
+          }
+        ]
+      },
+      {
+        "id": "operations",
+        "title": "Operationen",
+        "fields": [
+          {
+            "name": "@save",
+            "label": "Speichern",
+            "type": "action",
+            "default": null,
+            "meaning": "save",
+            "text": "Speichern übernimmt das aktuelle Formular für den ausgewählten Shop; allein das Ändern eines Schalters oder einer Auswahl speichert nichts. In GA4 werden Messung, Bestellungen und Erweitert gemeinsam gespeichert; die getrennten Bannerformulare werden unabhängig gespeichert.",
+            "text_language": "de",
+            "options": []
+          },
+          {
+            "name": "@updates",
+            "label": "Aktualisierungsprüfung",
+            "type": "action",
+            "default": null,
+            "meaning": "update",
+            "text": "Prüfen Sie die Metadaten der neuesten stabilen GitHub-Veröffentlichung. Dabei wird kein Code heruntergeladen oder installiert. Installierte Version, neueste Version und UTC-Prüfzeit sind unterschiedliche Werte; nicht verfügbar bedeutet nicht aktuell. Installieren Sie nur das Installations-ZIP der Veröffentlichung mit seiner SHA256-Prüfsumme.",
+            "text_language": "de",
+            "options": []
+          }
+        ]
+      }
+    ],
+    "captions": {
+      "intro": "Suchen Sie dieselbe Registerkarte und denselben Einstellungsnamen wie im Konfigurationsformular. Jeder Eintrag erklärt die Wirkung, die Eingabe und die verfügbaren Optionen. Ändern Sie die Einstellungen für einen Shop und verwenden Sie anschließend die Schaltfläche Speichern des jeweiligen Abschnitts.",
+      "default": "Standardwert",
+      "expected": "Was eingeben / auswählen",
+      "choices": "Verfügbare Optionen",
+      "on": "Ein",
+      "off": "Aus",
+      "empty": "Leer",
+      "action": "Aktion; kein gespeicherter Wert",
+      "dynamic": "Abhängig vom Shop / der gewählten Sprache"
+    },
+    "missing_translations": [],
+    "source_language": "en"
+  }
+}
