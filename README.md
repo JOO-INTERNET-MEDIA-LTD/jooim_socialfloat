@@ -1,4 +1,6 @@
-# Floating Social Media Buttons
+# Floating Social Links
+
+Display links from the Social Media Follow module in a floating sidebar.
 
 Shows configured ps_socialfollow URLs as a fixed slide-out social sidebar. The existing ten networks are preserved; the module adds no tracking SDK.
 

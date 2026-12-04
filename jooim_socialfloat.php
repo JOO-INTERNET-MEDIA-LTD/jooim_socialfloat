@@ -32,15 +32,15 @@ class Jooim_Socialfloat extends Module
     {
         $this->name = 'jooim_socialfloat';
         $this->tab = 'front_office_features';
-        $this->version = '1.00.00';
+        $this->version = '1.00.01';
         $this->author = 'JOO INTERNET MEDIA LTD';
         $this->need_instance = 0;
         $this->bootstrap = true;
 
         parent::__construct();
 
-        $this->displayName = $this->l('Floating Social Media Buttons');
-        $this->description = $this->l('Displays ps_socialfollow links as a left-side slide-out social sidebar.');
+        $this->displayName = $this->l('Floating Social Links');
+        $this->description = $this->l('Display links from the Social Media Follow module in a floating sidebar.');
         $this->ps_versions_compliancy = ['min' => '8.0.0', 'max' => '9.99.99'];
         $this->templateFile = 'module:' . $this->name . '/views/templates/hook/sidebar.tpl';
     }

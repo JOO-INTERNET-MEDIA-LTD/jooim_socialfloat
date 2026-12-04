@@ -13,10 +13,10 @@ $_MODULE['<{jooim_socialfloat}prestashop>footer_attribution_68af74b08d0a6bef3a7c
 $_MODULE['<{jooim_socialfloat}prestashop>jooim_socialfloat_f35100dd22e8635d36b20148aca9fc80'] = 'Disable the old najsocialfloat module before installing this module. Existing settings are retained.';
 $_MODULE['<{jooim_socialfloat}prestashop>sidebar_f35100dd22e8635d36b20148aca9fc80'] = 'Disable the old najsocialfloat module before installing this module. Existing settings are retained.';
 $_MODULE['<{jooim_socialfloat}prestashop>footer_attribution_f35100dd22e8635d36b20148aca9fc80'] = 'Disable the old najsocialfloat module before installing this module. Existing settings are retained.';
-$_MODULE['<{jooim_socialfloat}prestashop>jooim_socialfloat_d97ccbe5e26dde48fda901d8f4d95fba'] = 'Displays ps_socialfollow links as a left-side slide-out social sidebar.';
+$_MODULE['<{jooim_socialfloat}prestashop>jooim_socialfloat_1189f074198e9509cad69575685f65b7'] = 'Display links from the Social Media Follow module in a floating sidebar.';
 $_MODULE['<{jooim_socialfloat}prestashop>sidebar_d97ccbe5e26dde48fda901d8f4d95fba'] = 'Displays ps_socialfollow links as a left-side slide-out social sidebar.';
 $_MODULE['<{jooim_socialfloat}prestashop>footer_attribution_d97ccbe5e26dde48fda901d8f4d95fba'] = 'Displays ps_socialfollow links as a left-side slide-out social sidebar.';
-$_MODULE['<{jooim_socialfloat}prestashop>jooim_socialfloat_ab055eac07b358b39fe8790c5553ebc8'] = 'Floating Social Media Buttons';
+$_MODULE['<{jooim_socialfloat}prestashop>jooim_socialfloat_5a9e61944a8078954f0d21786ecf83b1'] = 'Floating Social Links';
 $_MODULE['<{jooim_socialfloat}prestashop>sidebar_ab055eac07b358b39fe8790c5553ebc8'] = 'Floating Social Media Buttons';
 $_MODULE['<{jooim_socialfloat}prestashop>footer_attribution_ab055eac07b358b39fe8790c5553ebc8'] = 'Floating Social Media Buttons';
 $_MODULE['<{jooim_socialfloat}prestashop>jooim_socialfloat_a73444575df07ce1ffd5240088bf4c8b'] = 'Floating sidebar settings';

@@ -27,7 +27,7 @@ $c->link=new class{public function getAdminLink(...$args){return 'https://shop.t
 require __DIR__.'/../jooim_socialfloat.php';
 class SocialProbe extends Jooim_Socialfloat{public function links(){return $this->getSocialLinks();}protected function renderForm(){return '<form method="post"></form>';}}
 $checks=0;function check($ok,$name){global $checks;++$checks;if(!$ok){throw new RuntimeException($name);}}
-$m=new SocialProbe();check($m->name==='jooim_socialfloat'&&$m->version==='1.00.00','Identity and version');
+$m=new SocialProbe();check($m->name==='jooim_socialfloat'&&$m->version==='1.00.01','Identity and version');
 Configuration::$values=['NAJSOCIALFLOAT_TOP'=>43,'NAJSOCIALFLOAT_HIDE_MOBILE'=>0,'BLOCKSOCIAL_FACEBOOK'=>'https://facebook.com/example','BLOCKSOCIAL_RSS'=>'javascript:alert(1)','BLOCKSOCIAL_INSTAGRAM'=>'https://user:pass@example.test/'];
 check($m->install(),'Install');check(Configuration::$values['NAJSOCIALFLOAT_TOP']===43&&Configuration::$values['NAJSOCIALFLOAT_HIDE_MOBILE']===0,'Legacy preferences retained');
 check(count($m->links())===1 && $m->links()[0]['icon']==='/shop/modules/jooim_socialfloat/views/img/facebook.svg','Safe link filtering and renamed asset path');
