@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <module>
     <name>jooim_socialfloat</name>
-    <displayName><![CDATA[Floating Social Media Buttons]]></displayName>
-    <version><![CDATA[1.00.00]]></version>
-    <description><![CDATA[Displays ps_socialfollow links as a left-side slide-out social sidebar.]]></description>
+    <displayName><![CDATA[Floating Social Links]]></displayName>
+    <version><![CDATA[1.00.01]]></version>
+    <description><![CDATA[Display links from the Social Media Follow module in a floating sidebar.]]></description>
     <author><![CDATA[JOO INTERNET MEDIA LTD]]></author>
     <tab><![CDATA[front_office_features]]></tab>
     <is_configurable>1</is_configurable>
